@@ -1,0 +1,78 @@
+:root {
+    --body-bg-image: url('../assets/backgrounds/autumnleavemove.gif');
+    --content: #971c76;
+}
+
+
+
+@font-face {
+    font-family: standard-bitmap; src: url('../assets/fonts/JMHCthulhumbusArcade/JMHCthulhumbusArcade.otf') format("truetype");}
+
+@font-face {
+    font-family: forward-serif; src: url('../assets/fonts/forward_serif/ForwardSerif_PERSONAL_USE_ONLY.otf') format("opentype");}
+
+@font-face {
+    font-family: forward-serif-bold; src: url('../assets/fonts/forward_serif/ForwardSerifBold_PERSONAL_USE_ONLY.otf') format("opentype");}
+
+
+body {
+    font-family: 'standard-bitmap', sans-serif;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    background-image: var(--body-bg-image);
+}
+
+p {
+    color: #000000;
+    text-align: left;
+    text-transform: none;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: 'standard-bitmap', Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    
+    color: #000000;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+img.neve {
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 60%;
+}
+div.absolute{
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    position: relative;
+    text-align: center;
+}
+
+.centered {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Start https://www.cursors-4u.com */ * {cursor: url(https://ani.cursors-4u.net/symbols/sym-8/sym755.ani), url(https://ani.cursors-4u.net/symbols/sym-8/sym755.png), auto !important;} /* End https://www.cursors-4u.com */
